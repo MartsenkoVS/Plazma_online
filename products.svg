@@ -1,0 +1,58 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <style>svg > g {display:none} svg > g:target {display:inline}</style>
+  <defs>
+    <linearGradient id="clay" x2="0" y2="1">
+      <stop stop-color="#b93f11"/><stop offset=".18" stop-color="#eb753a"/><stop offset=".31" stop-color="#ffac74"/>
+      <stop offset=".44" stop-color="#f5894c"/><stop offset=".72" stop-color="#df5b21"/><stop offset=".94" stop-color="#a03812"/><stop offset="1" stop-color="#b94318"/>
+    </linearGradient>
+    <linearGradient id="well" x2=".8" y2="1">
+      <stop stop-color="#5a210f"/><stop offset=".5" stop-color="#9f3812"/><stop offset="1" stop-color="#f7894b"/>
+    </linearGradient>
+    <linearGradient id="dark" x2="0" y2="1"><stop stop-color="#646974"/><stop offset="1" stop-color="#232732"/></linearGradient>
+    <g id="lip">
+      <path d="M0-12h11q7 12 0 24H0z" fill="url(#clay)"/>
+      <path d="M5-12q7 12 0 24" fill="none" stroke="#923716" opacity=".55"/>
+      <path d="M7-12q7 12 0 24" fill="none" stroke="#ffd398" opacity=".8"/>
+      <ellipse rx="6" ry="12" fill="#fd9c60"/>
+      <ellipse rx="5" ry="10.6" fill="#71341e"/>
+      <ellipse cx="-.7" rx="4" ry="9.5" fill="url(#well)"/>
+    </g>
+    <g id="section">
+      <path d="M0-10h39c6 0 6 20 0 20H0Z" fill="url(#clay)"/>
+      <use xlink:href="#lip"/>
+    </g>
+    <g id="branch">
+      <use xlink:href="#section" transform="translate(11 39) rotate(-17)"/>
+      <use xlink:href="#section" transform="translate(11 19) rotate(34) scale(.7 .85)"/>
+      <use xlink:href="#lip" transform="translate(11 39) rotate(-17)"/>
+    </g>
+  </defs>
+  <g id="pipe" transform="translate(12 46) rotate(-35) scale(1.18 .93)"><use xlink:href="#section"/></g>
+  <g id="coupling" transform="translate(19 41) rotate(-35) scale(.78 1.24)">
+    <use xlink:href="#section"/><use xlink:href="#lip" transform="translate(38 0) scale(-1 1)"/>
+    <ellipse cx="38" rx="6" ry="12" fill="url(#clay)"/>
+  </g>
+  <g id="elbow" transform="rotate(-17 32 32)">
+    <use xlink:href="#section" transform="translate(10 42) scale(.6 1.06)"/>
+    <path d="m25 32 15-13 13 14-14 15q-4 5-13 4" fill="url(#clay)"/>
+    <use xlink:href="#lip" transform="translate(49 21) rotate(135)"/>
+    <use xlink:href="#lip" transform="translate(10 42)"/>
+  </g>
+  <g id="bend">
+    <path d="M13 34h17V16h21v19q0 17-17 19H13z" fill="url(#clay)"/>
+    <use xlink:href="#lip" transform="translate(40 14) rotate(90)"/>
+    <use xlink:href="#lip" transform="translate(13 44)"/>
+  </g>
+  <g id="tee"><use xlink:href="#branch"/></g>
+  <g id="plug" transform="translate(26 36) rotate(-35) scale(1.2 1.45)">
+    <path d="M-1-12h15q9 12 0 24H-1z" fill="url(#clay)"/><use xlink:href="#lip"/>
+    <ellipse rx="6" ry="11" fill="#e86b34"/>
+  </g>
+  <g id="valve" transform="rotate(-13 32 32)">
+    <use xlink:href="#section" transform="translate(9 39) scale(1.1 .9)"/>
+    <rect x="17" y="21" width="31" height="31" rx="7" fill="url(#clay)"/>
+    <rect x="14" y="15" width="36" height="10" rx="5" fill="url(#dark)"/>
+    <rect x="27" y="11" width="10" height="7" rx="2" fill="#dc4820"/>
+    <use xlink:href="#lip" transform="translate(10 39) scale(.8 .95)"/>
+  </g>
+</svg>
