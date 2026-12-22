@@ -1,0 +1,8 @@
+dist/
+test-results/
+playwright-report/
+src/order.json
+package-lock.json
+public/
+artifacts/
+generated_images/

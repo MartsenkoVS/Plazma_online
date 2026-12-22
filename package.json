@@ -1,0 +1,31 @@
+{
+  "name": "plazma-online",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview",
+    "test": "node --test --test-isolation=none tests/*.test.ts",
+    "test:e2e": "playwright test",
+    "check": "npm run format:check && npm test && npm run build && npm run test:e2e",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "typescript": "6.0.3",
+    "vite": "6.4.6",
+    "prettier": "3.6.2"
+  }
+}
